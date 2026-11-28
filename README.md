@@ -7,8 +7,6 @@ shortlist, and keeps a verifiable record of how each decision was reached.
 Resume content never leaves your infrastructure: all LLM calls go to a
 self-hosted model.
 
-> Status: under active development. Results below are filled in as each
-> module is evaluated.
 
 ## Why this exists
 
