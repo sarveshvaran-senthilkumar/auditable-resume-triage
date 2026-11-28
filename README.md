@@ -1,6 +1,6 @@
-# auditable-resume-triage
+# AUDITABLE RESUME TRIAGE SYSTEM
 
-**Auditable Resume Triage: Evidence-Backed Shortlisting from Email, with Built-In Guardrails**
+**Evidence-Backed Shortlisting from Email, with Built-In Guardrails**
 
 A local pipeline that turns a recruiter's inbox into a prioritized, explained
 shortlist, and keeps a verifiable record of how each decision was reached.
